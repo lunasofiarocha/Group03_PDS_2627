@@ -3,9 +3,9 @@
 Group 03 – Programming for Data Science (2026/27)
 
 ## Team
-- Rita Torres
-- Luna Rodrigues
-- Filipa Soares Franco
+- Rita Torres (20251474)
+- Luna Rodrigues (20251490)
+- Filipa Soares Franco (20251568)
 
 ## About
 Analysis of the all-time most streamed artists dataset (500 artists after
